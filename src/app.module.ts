@@ -15,7 +15,6 @@ import { DashboardModule } from './dashboard/dashboard.module';
 import { EmailModule } from './mail-send/mail.module';
 import { MigrationModule } from './migrations/migration.module';
 
-
 @Module({
   imports: [
     ConfigModule.forRoot({

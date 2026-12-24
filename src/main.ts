@@ -23,4 +23,3 @@ async function bootstrap() {
   console.log(`🚀 App server is running on port ${process.env.PORT ?? 3003}`);
 }
 bootstrap();
-

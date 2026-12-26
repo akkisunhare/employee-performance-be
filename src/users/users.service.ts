@@ -370,6 +370,7 @@ Your App Team`,
   //   ).exec();
   // }
   // user.service.ts
+  
   async updateIsUserEditForOrg(orgId: string, isUserEdit: boolean) {
     return this.userModel.updateMany(
       { organizationIds: orgId },

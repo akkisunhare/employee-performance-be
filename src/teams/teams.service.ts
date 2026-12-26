@@ -65,7 +65,6 @@ export class TeamsService {
         .populate('createdBy', 'name')
         .populate('lastUpdatedBy', 'name')
         .exec();
-
       return {
         success: true,
         message: 'Teams retrieved successfully',
@@ -90,7 +89,6 @@ export class TeamsService {
   // ): Promise<getAllTeamApiRes<Team[]>> {
   //   try {
   //     const skip = (page - 1) * limit;
-
   //     const [teams, total] = await Promise.all([
   //       this.teamModel
   //         .find({ organizationId: orgId })

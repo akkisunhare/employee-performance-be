@@ -22,7 +22,7 @@ export class AuthService {
 
   async signup(name: string, email: string, password: string): Promise<any> {
     try {
-      // Input validation
+      // Input validation 
       if (!name || !email || !password) {
         throw new BadRequestException(
           'All fields (name, email, password) are required',
@@ -56,7 +56,6 @@ export class AuthService {
 
       return { token, user };
     } catch (error) {
-      // Re-throw known exceptions, wrap unknown ones
       if (
         error instanceof BadRequestException ||
         error instanceof InternalServerErrorException

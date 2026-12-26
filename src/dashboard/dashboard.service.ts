@@ -15,6 +15,7 @@ export class DashboardService {
     @InjectModel(Quarter.name) private QuatersModule: Model<QuarterDocument>,
     @InjectModel(Priority.name) private priorityModel: Model<PriorityDocument>,
   ) {}
+  
   async getDashbordTeam(teamId: string): Promise<any> {
     try {
       const totals = {
@@ -84,6 +85,7 @@ export class DashboardService {
       );
     }
   }
+
   async calculateKpi(data) {
     const type = data?.divisionType;
     const quarter = data.quarter; // "q1-2025"
@@ -207,6 +209,7 @@ export class DashboardService {
       intervalsLeft: `${intervalsLeft}`,
     };
   }
+
   async getIntervalsLeft(data: any) {
     const [qtr, year] = data.quarter.split('-');
     const foundQuarter: any = await this.QuatersModule.find({
@@ -237,6 +240,7 @@ export class DashboardService {
     // Return weeks left
     return left;
   }
+
   async getMyDashbordData(req: any, data: any) {
     try {
       let dashboardData = [];

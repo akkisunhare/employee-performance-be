@@ -362,7 +362,6 @@ Your App Team`,
 
   // async updateIsUserEdit(userId: string, isUserEdit: boolean): Promise<User> {
   //   console.log(userId, isUserEdit);
-    
   //   return this.userModel.findByIdAndUpdate(
   //     userId,
   //     { isUserEdit },
@@ -370,7 +369,7 @@ Your App Team`,
   //   ).exec();
   // }
   // user.service.ts
-  
+
   async updateIsUserEditForOrg(orgId: string, isUserEdit: boolean) {
     return this.userModel.updateMany(
       { organizationIds: orgId },
